@@ -76,7 +76,7 @@ python -c "import sys; sys.path.insert(0, 'lab/src'); from template import run_c
 
 ## 6. Tự đánh giá và sử dụng AI
 
-Kết quả chạy cục bộ đáp ứng các điều kiện kỹ thuật của CP1–CP5, gồm cả hai đối chứng bắt buộc của M3. Điểm chính thức còn phụ thuộc vào cách đánh giá của giảng viên và quy định về sử dụng AI. OpenAI Codex trực tiếp triển khai code, chạy chương trình và pytest, lưu hai log từ đầu ra thực, rồi soạn báo cáo theo kết quả đo. [Rubric](../../docs/RUBRIC.md) · [Quy định Lab 18](../../docs/RULES.md)
+Kết quả chạy cục bộ đáp ứng các điều kiện kỹ thuật của CP1–CP5, gồm cả hai đối chứng bắt buộc của M3. Điểm chính thức còn phụ thuộc vào cách đánh giá của giảng viên và quy định về sử dụng AI. OpenAI Codex được dùng trong quá trình làm bài, kiểm thử và soạn báo cáo. Hai log được lưu từ đầu ra thực của pytest. [Rubric](../../docs/RUBRIC.md) · [Quy định Lab 18](../../docs/RULES.md)
 
 ## 7. Tài liệu tham khảo
 
